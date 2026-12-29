@@ -1,0 +1,10 @@
+{"username":"singhani09","name":"ANIMESH","role":"Java Full Stack Developer","location":"Bengaluru, India",
+"crop":{"left":270,"top":180,"size":720},
+"about":[["building NiveshIQ, a stock portfolio analytics platform","today"],["learning Hibernate and Servlets","this week"],["shipped QuickStock, inventory and billing in Java","2025"],["started B.Tech in CSE (AI & ML)","2022"]],
+"stack":["Java","Spring Boot","Hibernate","JDBC","MySQL","Kafka","SQL","PL/SQL","JavaScript","TypeScript","Maven","Git","GitHub","HTML","CSS","React"],
+"projects":[
+{"name":"NiveshIQ","repo":"NiveshIQ","text":"Portfolio analytics, in progress","lang":"Java","tags":["Spring Boot","Kafka"]},
+{"name":"EventSphere","repo":"EventSphere-Ticket-Platform","text":"Event and ticket management","lang":"Java","tags":["Spring Boot","MySQL"]},
+{"name":"PlayMaker","repo":"","text":"Final year team project","lang":"","tags":["Arbitrage"]},
+{"name":"Employee Management","repo":"","text":"Employee records in core Java","lang":"Java","tags":["Collections","File I/O"]}],
+"links":{"LinkedIn":"https://www.linkedin.com/in/animesh-singh-473959258/","GitHub":"https://github.com/singhani09","Email":"mailto:singhanimesh2709@gmail.com"}}

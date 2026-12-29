@@ -1,16 +1,17 @@
-## Hi there 👋
-
-<!--
-**singhani09/singhani09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" alt="ANIMESH, Java Full Stack Developer" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" alt="About: building NiveshIQ, a stock portfolio analytics platform; learning Hibernate and Servlets; shipped QuickStock, inventory and billing in Java; started B.Tech in CSE (AI &amp; ML)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" alt="Stack: Java, Spring Boot, Hibernate, JDBC, MySQL, Kafka, SQL, PL/SQL, JavaScript, TypeScript, Maven, Git, GitHub, HTML, CSS, React" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" alt="GitHub stats" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" alt="Languages used" width="49%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" alt="Contribution streak" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-title-dark.svg"><img src="profile/cards/projects-title-light.svg" alt="Projects" width="100%"></picture>
+<a href="https://github.com/singhani09/NiveshIQ"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project0-dark.svg"><img src="profile/cards/project0-light.svg" alt="NiveshIQ: Portfolio analytics, in progress" width="49%"></picture></a>
+<a href="https://github.com/singhani09/EventSphere-Ticket-Platform"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project1-dark.svg"><img src="profile/cards/project1-light.svg" alt="EventSphere: Event and ticket management" width="49%"></picture></a>
+<a href="https://github.com/singhani09?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project2-dark.svg"><img src="profile/cards/project2-light.svg" alt="PlayMaker: Final year team project" width="49%"></picture></a>
+<a href="https://github.com/singhani09?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project3-dark.svg"><img src="profile/cards/project3-light.svg" alt="Employee Management: Employee records in core Java" width="49%"></picture></a>
+<a href="https://www.linkedin.com/in/animesh-singh-473959258/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-LinkedIn-dark.svg"><img src="profile/cards/link-LinkedIn-light.svg" alt="LinkedIn" width="23%"></picture></a>
+<a href="https://github.com/singhani09"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-GitHub-dark.svg"><img src="profile/cards/link-GitHub-light.svg" alt="GitHub" width="23%"></picture></a>
+<a href="mailto:singhanimesh2709@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-Email-dark.svg"><img src="profile/cards/link-Email-light.svg" alt="Email" width="23%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" alt="Everything up-to-date" width="100%"></picture>
+</p>

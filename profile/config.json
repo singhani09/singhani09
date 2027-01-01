@@ -1,5 +1,4 @@
 {"username":"singhani09","name":"ANIMESH","role":"Java Full Stack Developer","location":"Bengaluru, India",
-"crop":{"left":270,"top":180,"size":720},
 "about":[["building NiveshIQ, an event-driven portfolio analytics platform","today"],["developing EventSphere, a full-stack ticket booking platform","this month"],["learning Spring Boot, Kafka, Hibernate, and AI integration","ongoing"],["pursuing B.Tech in CSE (AI & ML)","2022"]],
 "stack":["Java","Spring Boot","Hibernate","JDBC","MySQL","Kafka","SQL","PL/SQL","JavaScript","TypeScript","Maven","Git","GitHub","HTML","CSS","React"],
 "projects":[

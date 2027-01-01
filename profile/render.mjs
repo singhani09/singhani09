@@ -1,5 +1,5 @@
 import fs from 'node:fs';import crypto from 'node:crypto';
-import sharp from 'sharp';import subset from 'subset-font';import * as icons from 'simple-icons';
+import subset from 'subset-font';import * as icons from 'simple-icons';
 const cfg=JSON.parse(fs.readFileSync('profile/config.json'));
 const sample=!fs.existsSync('profile/data/github.json');
 const data=sample?{commits:120,prs:8,issues:4,stars:6,repos:10,total:0,
@@ -25,18 +25,13 @@ async function card(name,w,h,t,body,used=false){
  fs.writeFileSync(`profile/cards/${name}-${t.n}.svg`,`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><style>${css}</style><rect x="1" y="1" width="${w-2}" height="${h-2}" rx="16" fill="${t.bg}" stroke="${t.bd}" stroke-width="2"/>${body}${used&&sample?txt(w-20,h-14,'Sample data',14,t.mu,'text-anchor="end"'):''}</svg>`);
 }
 const F={A:'01110100011000111111100011000110001',N:'10001110011010110011100011000110001',I:'11111001000010000100001000010011111',M:'10001110111010110101100011000110001',E:'11111100001000011110100001000011111',S:'01111100001000001110000010000111110',H:'10001100011000111111100011000110001'};
-const {crop}=cfg;
-const px=await sharp('profile/photo.jpeg').rotate().extract({left:crop.left,top:crop.top,width:crop.size,height:crop.size}).resize(40,40).removeAlpha().raw().toBuffer();
 const icon=(label,x,y,s,fill)=>{const slug={Java:'openjdk',CSS:'css',HTML:'html5','Spring Boot':'springboot',Kafka:'apachekafka',Maven:'apachemaven'}[label]||label.toLowerCase().replace(/\W/g,'');
  const i=Object.values(icons).find(i=>i.slug===slug);
  return i?`<path transform="translate(${x} ${y}) scale(${s/24})" d="${i.path}" fill="${fill}"/>`:`<rect x="${x}" y="${y}" width="${s}" height="${s}" rx="4" fill="none" stroke="${fill}" stroke-width="2"/>`};
 const fmt=d=>d?new Date(d).toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'}):'';
 fs.mkdirSync('profile/cards',{recursive:true});
 for(const [n,c] of Object.entries(themes)){const t={...c,n},s=t.s;let b='';
- for(let i=0;i<1600;i++){const [r,g,bl]=px.subarray(i*3,i*3+3);const L=.3*r+.59*g+.11*bl,sat=Math.max(r,g,bl)-Math.min(r,g,bl);
-  const bgPix=L>150&&sat<30;let k=bgPix?0:Math.min(4,1+Math.floor((n==='light'?255-L:L)/64));
-  b+=box(30+(i%40)*9,30+Math.floor(i/40)*9,8,s[k],(i%40+Math.floor(i/40))*.015)}
- const cell=17,ox=450,cols=cfg.name.length*6-1;
+ const cell=17,cols=cfg.name.length*6-1,ox=Math.round((1280-cols*cell)/2);
  for(let x=0;x<cols;x++)for(let y=0;y<7;y++){const on=F[cfg.name[Math.floor(x/6)]]?.[y*5+x%6]==='1'&&x%6<5;
   b+=box(ox+x*cell,110+y*cell,15,on?s[3]:s[(x*3+y*5)%7===0?1:0],x*.04)}
  b+=txt(ox,285,cfg.role,30,t.tx)+txt(ox,325,cfg.location,22,t.mu);

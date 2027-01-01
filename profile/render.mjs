@@ -72,8 +72,9 @@ for(const [n,c] of Object.entries(themes)){const t={...c,n},s=t.s;let b='';
 }
 const pic=(n,alt,w)=>`<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/${n}-dark.svg"><img src="profile/cards/${n}-light.svg" alt="${esc(alt)}" width="${w}"></picture>`;
 const a=(url,x)=>`<a href="${url}">${x}</a>`,u=`https://github.com/${cfg.username}`;
+const leetcode=`<a href="https://leetcode.com/u/singhanimesh/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/singhanimesh?theme=dark"><img src="https://leetcard.jacoblin.cool/singhanimesh?theme=light" alt="LeetCode progress for singhanimesh" width="32%"></picture></a>`;
 const md=['<p align="center">',pic('header',`${cfg.name}, ${cfg.role}`,'100%'),pic('about','About: '+cfg.about.map(x=>x[0]).join('; '),'100%'),pic('stack','Stack: '+cfg.stack.join(', '),'100%'),
- pic('stats','GitHub stats','49%')+'\n'+pic('languages','Languages used','49%'),pic('streak','Contribution streak','100%'),pic('projects-title','Projects','100%'),
+ pic('stats','GitHub stats','32%')+'\n'+pic('languages','Languages used','32%')+'\n'+leetcode,pic('streak','Contribution streak','100%'),pic('projects-title','Projects','100%'),
  cfg.projects.map((p,i)=>a(p.repo?`${u}/${p.repo}`:u+'?tab=repositories',pic(`project${i}`,`${p.name}: ${p.text}`,'49%'))).join('\n'),
  Object.entries(cfg.links).map(([l,h])=>a(h,pic(`link-${l}`,l,'23%'))).join('\n'),pic('footer','Everything up-to-date','100%'),'</p>',''].join('\n');
 fs.writeFileSync('README.md',md);
